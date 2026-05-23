@@ -1,0 +1,1 @@
+CodeAlpha_ImageGallery – A responsive image gallery built using HTML, CSS, and JavaScript. Features next/prev navigation, lightbox view, hover effects, smooth transitions, and image categories with filters for an enhanced user experience. #CodeAlpha
